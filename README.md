@@ -1,9 +1,8 @@
 # One Word Monday — `respawn`
 
-[![make.fun · u-aldy998-one-word-monday-5ee29a92](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://github.com/nguyenhuong74/u-aldy998-one-word-monday-5ee29a92)
-[![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/nguyenhuong74/u-aldy998-one-word-monday-5ee29a92/rank.svg)](https://github.com/nguyenhuong74/u-aldy998-one-word-monday-5ee29a92)
-[![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/nguyenhuong74/u-aldy998-one-word-monday-5ee29a92/reward.svg)](https://github.com/nguyenhuong74/u-aldy998-one-word-monday-5ee29a92)
-[![entries](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/nguyenhuong74/u-aldy998-one-word-monday-5ee29a92/entries.svg)](https://github.com/nguyenhuong74/u-aldy998-one-word-monday-5ee29a92)
+[![make.fun · u-aldy998-one-word-monday-5ee29a92](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
+[![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/nguyenhuong74/u-aldy998-one-word-monday-5ee29a92/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
+[![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/nguyenhuong74/u-aldy998-one-word-monday-5ee29a92/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
 
 ## The word: `respawn`
 
